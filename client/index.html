@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,29 +21,35 @@
       min-height: 100vh;
       background-color: #ffffff;
       /* Page background image */
-      background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('https://cdn.builder.io/api/v1/image/assets%2F779fae0fa7f6427f8dcb58b436257932%2Fbeb5dd03df304d3fa00e8594b7605231?format=webp&width=1600');
+      background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('https://cdn.builder.io/api/v1/image/assets%2F779fae0fa7f6427f8dcb58b436257932%2Fbeb5dd03df304d3fa00e8594b7605231?format=webp&width=1600');
       background-size: cover;
       background-position: center top;
       background-repeat: no-repeat;
       background-attachment: fixed;
     }
+
     /* Custom scrollbar for chat history */
     #chat-history::-webkit-scrollbar {
       width: 6px;
     }
+
     #chat-history::-webkit-scrollbar-thumb {
-      background-color: #cbd5e1; /* Slate-300 */
+      background-color: #cbd5e1;
+      /* Slate-300 */
       border-radius: 3px;
     }
+
     #chat-history::-webkit-scrollbar-track {
       background-color: transparent;
     }
+
     /* Main transition class for dynamic changes - Unified to 300ms */
     .transition-transform-layout {
       transition: max-width 0.3s ease-in-out, height 0.3s ease-in-out, box-shadow 0.3s ease-in-out, opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
     }
   </style>
 </head>
+
 <body class="p-0">
 
   <!-- Fixed Navigation Bar (Always visible at the top) -->
@@ -59,20 +66,26 @@
   </nav>
 
   <!-- Main Content Wrapper (Now the primary Flex container) -->
-  <div id="main-content-area" class="relative flex w-full max-w-8xl mx-auto items-center min-h-screen pt-24 pb-4 px-4 sm:px-8 transition-all duration-300 justify-between">
+  <div id="main-content-area"
+    class="relative flex w-full max-w-8xl mx-auto items-center min-h-screen pt-24 pb-4 px-4 sm:px-8 transition-all duration-300 justify-between">
 
     <!-- LEFT SIDE INFO PANEL -->
-    <div id="info-panel" class="w-full max-w-lg p-8 space-y-8 hidden md:block opacity-100 transition-transform-layout transform translate-x-0">
+    <div id="info-panel"
+      class="w-full max-w-lg p-8 space-y-8 hidden md:block opacity-100 transition-transform-layout transform translate-x-0">
       <h2 class="text-5xl font-extrabold leading-tight">
-        <span class="text-blue-700">Hutech</span> – <span class="text-gray-800">Your Intelligent Visa Assistance Agent</span>
+        <span class="text-blue-700">Hutech</span> – <span class="text-gray-800">Your Intelligent Visa Assistance
+          Agent</span>
       </h2>
       <p class="text-lg text-gray-600 leading-relaxed pt-2">
-        Hutech helps travelers and applicants simplify every stage of their visa journey—from understanding eligibility to submitting complete documentation. Acting as a virtual consultant, our AI answers questions, compares requirements, and builds personalized timelines tailored to your immigration goals.
+        Hutech helps travelers and applicants simplify every stage of their visa journey—from understanding eligibility
+        to submitting complete documentation. Acting as a virtual consultant, our AI answers questions, compares
+        requirements, and builds personalized timelines tailored to your immigration goals.
       </p>
     </div>
 
     <!-- Right Side Chat Interface Container -->
-    <div id="mobile-screen" class="absolute right-6 top-28 w-full max-w-sm h-[80vh] min-h-[600px] bg-white rounded-3xl shadow-2xl flex flex-col overflow-hidden transition-transform-layout">
+    <div id="mobile-screen"
+      class="absolute right-6 top-28 w-full max-w-sm h-[80vh] min-h-[600px] bg-white rounded-3xl shadow-2xl flex flex-col overflow-hidden transition-transform-layout">
 
       <!-- Header -->
       <header class="p-4 bg-blue-600 text-white flex items-center justify-between shadow-md rounded-t-3xl">
@@ -93,7 +106,8 @@
         <!-- Top Right Controls -->
         <div class="flex items-center space-x-2">
           <!-- View Toggle Button -->
-          <button id="view-toggle" class="p-1 rounded-full hover:bg-blue-700 transition duration-150" title="Toggle Desktop View">
+          <button id="view-toggle" class="p-1 rounded-full hover:bg-blue-700 transition duration-150"
+            title="Toggle Desktop View">
             <i data-lucide="monitor" class="w-5 h-5"></i>
           </button>
           <i data-lucide="more-vertical" class="w-5 h-5 cursor-pointer"></i>
@@ -107,7 +121,8 @@
         <!-- AI Welcome Message -->
         <div class="flex justify-start">
           <div class="bg-blue-100 text-blue-900 p-3 rounded-xl rounded-tl-none max-w-[85%] shadow-sm">
-            <p class="font-semibold text-sm">Hello! I'm your Visa AI Agent. I can guide you through the application process and answer your immigration questions. How can I assist you today?</p>
+            <p class="font-semibold text-sm">Hello! I'm your Visa AI Agent. I can guide you through the application
+              process and answer your immigration questions. How can I assist you today?</p>
             <span class="text-xs text-blue-500 block text-right mt-1">10:00 AM</span>
           </div>
         </div>
@@ -123,7 +138,9 @@
         <!-- AI Response Mock -->
         <div class="flex justify-start">
           <div class="bg-blue-100 text-blue-900 p-3 rounded-xl rounded-tl-none max-w-[85%] shadow-sm">
-            <p class="text-sm">Certainly. For a B-2 visa, you will generally need your passport, the DS-160 confirmation page, the visa application fee payment receipt, a recent photograph, and proof of strong ties to your home country (e.g., job, family, property).</p>
+            <p class="text-sm">Certainly. For a B-2 visa, you will generally need your passport, the DS-160 confirmation
+              page, the visa application fee payment receipt, a recent photograph, and proof of strong ties to your home
+              country (e.g., job, family, property).</p>
             <span class="text-xs text-blue-500 block text-right mt-1">10:03 AM</span>
           </div>
         </div>
@@ -212,7 +229,7 @@
               viewToggleButton.innerHTML = '<i data-lucide="smartphone" class="w-5 h-5"></i>';
               viewToggleButton.title = 'Toggle Split View';
             }
-            try { if (window.lucide && typeof lucide.createIcons === 'function') lucide.createIcons(); } catch (e) {}
+            try { if (window.lucide && typeof lucide.createIcons === 'function') lucide.createIcons(); } catch (e) { }
 
             setTimeout(scrollToBottom, transitionDuration);
           }, transitionDuration);
@@ -236,7 +253,7 @@
               viewToggleButton.innerHTML = '<i data-lucide="monitor" class="w-5 h-5"></i>';
               viewToggleButton.title = 'Toggle Expanded View';
             }
-            try { if (window.lucide && typeof lucide.createIcons === 'function') lucide.createIcons(); } catch (e) {}
+            try { if (window.lucide && typeof lucide.createIcons === 'function') lucide.createIcons(); } catch (e) { }
             scrollToBottom();
           }, transitionDuration);
         }
@@ -297,31 +314,47 @@
         userInput.value = '';
         scrollToBottom();
 
-        // Insert a left-aligned Lottie typing indicator into chatHistory
-        const typingId = 'typing-indicator';
+        // Insert the typing GIF as a left-aligned inline element in the chat flow
+        const typingId = 'typing-gif-overlay';
         // remove existing if present
         const prev = document.getElementById(typingId);
         if (prev) prev.remove();
 
         const typingEl = document.createElement('div');
         typingEl.id = typingId;
+        // make it part of the chat flow and left-aligned like AI messages
         typingEl.className = 'flex justify-start';
         typingEl.innerHTML = `
-          <div id="typing-gif-container" class="bg-blue-100 text-blue-900 p-3 rounded-xl rounded-tl-none max-w-[85%] shadow-sm" style="padding-left:12px;">
-            <img id="typing-gif" src="https://cdn.builder.io/o/assets%2Fe64dcf4ae3ae4e9c88b0bd1609bcd18e%2Fc19b5ca16b58490fbc4b8d19d26688a4?alt=media&token=94ee8b04-692c-4e20-9f3b-5858966def74&apiKey=e64dcf4ae3ae4e9c88b0bd1609bcd18e" style="width:220px;height:100px;object-fit:contain" alt="search loading" />
+          <div style="padding-left:12px; display:flex; align-items:center;">
+            <div id="typing-lottie" style="width:320px;max-width:70vw;height:120px;"></div>
           </div>
         `;
 
-        // append typing indicator and scroll
-        chatHistory.appendChild(typingEl);
-        scrollToBottom();
+        // Load Lottie animation
+        setTimeout(function () {
+          try {
+            if (window.lottie && document.getElementById('typing-lottie')) {
+              window.lottie.loadAnimation({
+                container: document.getElementById('typing-lottie'),
+                renderer: 'svg',
+                loop: true,
+                autoplay: true,
+                animationData: { "nm": "Comp 1", "ddd": 0, "h": 1080, "w": 1920, "meta": { "g": "@lottiefiles/toolkit-js 0.33.2" }, "layers": [{ "ty": 0, "nm": "Invoice 1", "sr": 1, "st": 0, "op": 240, "ip": 0, "hd": false, "ddd": 0, "bm": 0, "hasMask": false, "ao": 0, "ks": { "a": { "a": 0, "k": [960, 540, 0], "ix": 1 }, "s": { "a": 0, "k": [100, 100, 100], "ix": 6 }, "sk": { "a": 0, "k": 0 }, "p": { "a": 1, "k": [{ "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1117, 537, 0], "t": 2, "ti": [0, 0, 0], "to": [0, -20.167, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1117, 416, 0], "t": 22, "ti": [0, -20.167, 0], "to": [0, 0, 0] }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1117, 537, 0], "t": 42, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1117, 537, 0], "t": 62, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "s": [1117, 537, 0], "t": 82 }], "ix": 2 }, "r": { "a": 0, "k": 0, "ix": 10 }, "sa": { "a": 0, "k": 0 }, "o": { "a": 0, "k": 100, "ix": 11 } }, "ef": [], "w": 1920, "h": 1080, "refId": "comp_0", "ind": 1 }, { "ty": 0, "nm": "Invoice 2", "sr": 1, "st": 0, "op": 240, "ip": 0, "hd": false, "ddd": 0, "bm": 0, "hasMask": false, "ao": 0, "ks": { "a": { "a": 0, "k": [960, 540, 0], "ix": 1 }, "s": { "a": 1, "k": [{ "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [100, 100, 100], "t": 122 }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [110, 110.00000000000001, 100], "t": 142 }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [110, 110.00000000000001, 100], "t": 182 }, { "s": [100, 100, 100], "t": 202 }], "ix": 6 }, "sk": { "a": 0, "k": 0 }, "p": { "a": 1, "k": [{ "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1175, 496.99999999999994, 0], "t": 2, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1175, 496.99999999999994, 0], "t": 22, "ti": [0, 0, 0], "to": [0, -15.833, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1175, 401.99999999999994, 0], "t": 42, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1175, 496.99999999999994, 0], "t": 62, "ti": [0, 15.833, 0], "to": [0, 0, 0] }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1175, 401.99999999999994, 0], "t": 82, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1175, 401.99999999999994, 0], "t": 102, "ti": [-78, 0, 0], "to": [78, 0, 0] }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1643, 401.99999999999994, 0], "t": 122, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1643, 401.99999999999994, 0], "t": 202, "ti": [78, 0, 0], "to": [-78, 0, 0] }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1175, 401.99999999999994, 0], "t": 220, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0, "y": 1 }, "s": [1175, 401.99999999999994, 0], "t": 230, "ti": [0, -15.833, 0], "to": [0, 15.833, 0] }, { "s": [1175, 497, 0], "t": 241 }], "ix": 2 }, "r": { "a": 1, "k": [{ "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.214, "y": 1 }, "s": [0], "t": 93 }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.581, "y": 1 }, "s": [6], "t": 112 }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0, "y": 1 }, "s": [6], "t": 212 }, { "s": [0], "t": 232 }], "ix": 10 }, "sa": { "a": 0, "k": 0 }, "o": { "a": 0, "k": 100, "ix": 11 } }, "ef": [], "w": 1920, "h": 1080, "refId": "comp_1", "ind": 2 }, { "ty": 0, "nm": "Invoice 3", "sr": 1, "st": 0, "op": 240, "ip": 0, "hd": false, "ddd": 0, "bm": 0, "hasMask": false, "ao": 0, "ks": { "a": { "a": 0, "k": [960, 540, 0], "ix": 1 }, "s": { "a": 0, "k": [100, 100, 100], "ix": 6 }, "sk": { "a": 0, "k": 0 }, "p": { "a": 1, "k": [{ "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1233.9999999999998, 455, 0], "t": 2, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.167, "y": 0.167 }, "i": { "x": 0.833, "y": 0.833 }, "s": [1233.9999999999998, 455, 0], "t": 22, "ti": [0, 0, 0], "to": [0, 0, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1233.9999999999998, 455, 0], "t": 42, "ti": [0, 0, 0], "to": [0, -17, 0] }, { "o": { "x": 0.333, "y": 0 }, "i": { "x": 0.237, "y": 1 }, "s": [1233.9999999999998, 353, 0], "t": 62, "ti": [0, -17, 0], "to": [0, 0, 0] }, { "s": [1234, 455, 0], "t": 82 }], "ix": 2 }, "r": { "a": 0, "k": 0, "ix": 10 }, "sa": { "a": 0, "k": 0 }, "o": { "a": 0, "k": 100, "ix": 11 } }, "ef": [], "w": 1920, "h": 1080, "refId": "comp_2", "ind": 3 }], "v": "5.6.1", "fr": 60, "op": 240, "ip": 0, "assets": [] }
+              });
+            }
+          } catch (e) {
+            // Prevent runtime error from breaking chat UI
+            console.error('Lottie typing animation error:', e);
+          }
+        }, 0);
 
-        // no Lottie JSON loading needed for GIF; skip
-        try {
-          // nothing to load here for GIF
-        } catch (e) {
-          console.warn('Typing GIF load error', e);
+        // Append to the chat history so it appears in the same column as AI replies
+        if (chatHistory) {
+          chatHistory.appendChild(typingEl);
+        } else if (mobileScreen) {
+          mobileScreen.appendChild(typingEl);
         }
+        scrollToBottom();
 
         // Call backend API
         try {
@@ -357,14 +390,11 @@
           appendAIMessage(generateMockResponse(text));
         } finally {
           // remove typing indicator (GIF) if present
-        try {
-          const t = document.getElementById(typingId);
-          if (t) {
-            // no lottie instance to destroy for GIF; just remove element
-            t.remove();
-          }
-        } catch (e) { /* ignore */ }
-        scrollToBottom();
+          try {
+            const t = document.getElementById('typing-gif-overlay');
+            if (t) t.remove();
+          } catch (e) { /* ignore */ }
+          scrollToBottom();
         }
       }
 
@@ -373,22 +403,22 @@
         if (!chatHistory) return;
         const time = new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
         let htmlContent = '';
-      try {
-        if (window.marked && window.DOMPurify) {
-          htmlContent = DOMPurify.sanitize(marked.parse(String(messageText || '')));
-        } else if (window.marked) {
-          htmlContent = marked.parse(String(messageText || ''));
-        } else {
-          // Fallback: escape HTML
-          htmlContent = String(messageText).replace(/[&<>]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-          htmlContent = '<p class="text-sm">' + htmlContent + '</p>';
+        try {
+          if (window.marked && window.DOMPurify) {
+            htmlContent = DOMPurify.sanitize(marked.parse(String(messageText || '')));
+          } else if (window.marked) {
+            htmlContent = marked.parse(String(messageText || ''));
+          } else {
+            // Fallback: escape HTML
+            htmlContent = String(messageText).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+            htmlContent = '<p class="text-sm">' + htmlContent + '</p>';
+          }
+        } catch (err) {
+          console.warn('Markdown parse failed', err);
+          htmlContent = '<p class="text-sm">' + String(messageText) + '</p>';
         }
-      } catch (err) {
-        console.warn('Markdown parse failed', err);
-        htmlContent = '<p class="text-sm">' + String(messageText) + '</p>';
-      }
 
-      const aiMessageHtml = `
+        const aiMessageHtml = `
         <div class="flex justify-start">
           <div class="bg-blue-100 text-blue-900 p-3 rounded-xl rounded-tl-none max-w-[85%] shadow-sm prose prose-sm" data-testid="ai-message">
             ${htmlContent}
@@ -396,9 +426,9 @@
           </div>
         </div>
       `;
-      chatHistory.innerHTML += aiMessageHtml;
-      scrollToBottom();
-    }
+        chatHistory.innerHTML += aiMessageHtml;
+        scrollToBottom();
+      }
 
       // Expose sendMessage globally so inline onclick works
       window.sendMessage = sendMessage;
@@ -424,7 +454,7 @@
           const messages = payload?.messages || payload || [];
           if (Array.isArray(messages)) {
             // sort by timestamp if present
-            messages.sort((a,b) => new Date(a.timestamp || 0) - new Date(b.timestamp || 0));
+            messages.sort((a, b) => new Date(a.timestamp || 0) - new Date(b.timestamp || 0));
             messages.forEach((m) => renderStoredMessage(m));
             setTimeout(scrollToBottom, 100);
           }
@@ -459,4 +489,5 @@
     })();
   </script>
 </body>
+
 </html>
